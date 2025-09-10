@@ -37,11 +37,14 @@ github-actions-assignment/
 
 ## 📊 Implementation Details
 
-### run.sh
+### Files
 ```bash
+#run.sh
+
 #!/bin/bash
 echo "Hello World from Bhagwan and Sir"
-package.json
+#package.json
+
 json
 {
   "name": "github-actions-assignment",
@@ -52,7 +55,8 @@ json
   }
 }
 
-Source Files:
+#Source Files
+
 math.js: Contains utility functions (add, subtract)
 test.js: Implements test cases for verification
 
@@ -66,5 +70,4 @@ Results: Check GitHub Actions tab for execution logs and results
 
 ✅ Green checkmark indicates successful execution
 ❌ Red cross indicates failure with detailed logs
-
 ⏱️ Real-time execution monitoring available.
