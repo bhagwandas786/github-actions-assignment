@@ -16,6 +16,7 @@ github-actions-assignment/
 │ └── lint-test.yml # Linting and testing workflow
 ├── math.js # Utility functions module
 ├── test.js # Test cases implementation
+├── package-locke # exact versions of dependencies
 ├── run.sh # Demonstration shell script
 ├── package.json # Project configuration
 └── README.md # Documentation
@@ -33,6 +34,7 @@ github-actions-assignment/
 **File**: `.github/workflows/lint-test.yml`
 - Triggers on: `push` and `pull_request` events
 - Runs: `npm run lint` and `npm test`
+- cache: npm 
 - Environment: Node.js 18 on Ubuntu
 
 ## 📊 Implementation Details
