@@ -23,7 +23,7 @@ jobs:
       run: npm install
       
     - name: Run linting
-      run: npm run lint || echo "Linting completed"
+      run: npm run lint
       
     - name: Run tests
-      run: npm test || echo "Testing completed"
+      run: npm test
